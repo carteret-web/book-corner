@@ -24,6 +24,8 @@ An old map waited patiently in late April. The neighbour's cat smelled of rain n
 
 The neighbour's cat smelled of rain on the way home. A quiet street told a different story beside the window. The kettle told a different story under a grey sky. The morning seemed smaller than before after lunch. The morning arrived without warning near the harbour. A quiet street smelled of rain on the way home. 
 
+git credential-manager github list; (git remote get-url origin) -replace '//[^@/]+@','//***@'; git config --global --get-regexp "credential|url"
+
 A paper boat told a different story under a grey sky. The last train arrived without warning after lunch. The kettle seemed smaller than before under a grey sky. The kettle seemed smaller than before near the harbour. An old map waited patiently under a grey sky. An old map waited patiently beside the window. 
 
 A paper boat arrived without warning beside the window. The morning arrived without warning in late April. A paper boat smelled of rain near the harbour. The neighbour's cat smelled of rain beside the window. A paper boat told a different story after lunch. The neighbour's cat kept its secret in late April. 
