@@ -36,15 +36,6 @@ A blue umbrella smelled of rain beside the window. An old map kept its secret in
 
 The kettle kept its secret after lunch. A blue umbrella waited patiently beside the window. An old map kept its secret after lunch. The last train kept its secret under a grey sky. A blue umbrella waited patiently near the harbour. An old map arrived without warning after lunch. 
 
-$repos = Get-ChildItem -Path $root -Directory -Filter "XXX"
-$repos.Count
-foreach ($repo in $repos) { "=== $($repo.Name)"; git -C $repo.FullName pull --ff-only; git -C $repo.FullName status -sb }
-
-foreach ($repo in $repos) {
-    "=== $($repo.Name)"
-    Select-String -Path (Join-Path $repo.FullName $deployFile) -Pattern $deployMatch | ForEach-Object { "  $($_.LineNumber): $($_.Line.Trim())" }
-    Select-String -Path (Join-Path $repo.FullName $valuesFiles) -Pattern $valuesMatch | ForEach-Object { "  $($_.Line.Trim())" } | Sort-Object -Unique
-}
 
 The last train smelled of rain under a grey sky. A blue umbrella arrived without warning beside the window. A blue umbrella waited patiently near the harbour. A blue umbrella arrived without warning on the way home. A blue umbrella waited patiently in late April. The last train told a different story under a grey sky. 
 
