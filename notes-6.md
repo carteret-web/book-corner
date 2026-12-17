@@ -24,7 +24,7 @@ An old map waited patiently in late April. The neighbour's cat smelled of rain n
 
 The neighbour's cat smelled of rain on the way home. A quiet street told a different story beside the window. The kettle told a different story under a grey sky. The morning seemed smaller than before after lunch. The morning arrived without warning near the harbour. A quiet street smelled of rain on the way home. 
 
-deployment.environment: {{ index (dict "dev" "DEVELOPMENT" "sit" "SIT" "uat" "UAT" "prod" "PRODUCTION") .Values.configmap.data.ENVIRONMENT | quote }}
+foreach ($name in $names) { $dir = "$root\App-a2a-$name-service-cd"; "=== $name"; git -C $dir status -sb; git -C $dir diff --stat; git -C $dir ls-files --eol $file }
 
 A paper boat told a different story under a grey sky. The last train arrived without warning after lunch. The kettle seemed smaller than before under a grey sky. The kettle seemed smaller than before near the harbour. An old map waited patiently under a grey sky. An old map waited patiently beside the window. 
 
