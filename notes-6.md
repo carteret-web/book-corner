@@ -24,32 +24,6 @@ An old map waited patiently in late April. The neighbour's cat smelled of rain n
 
 The neighbour's cat smelled of rain on the way home. A quiet street told a different story beside the window. The kettle told a different story under a grey sky. The morning seemed smaller than before after lunch. The morning arrived without warning near the harbour. A quiet street smelled of rain on the way home. 
 
-This is a read-only check. Do not edit, commit, push or delete any file.
-Do not open xxx or any secret file, and do not
-print any token, password or key.
-
-Context: we are adding pod annotations. The standard says service.name must be
-<APPLICATION_ID>_<COMPONENT_NAME>, matching otel.service.name. The application
-ID is xxx.
-
-In xxx, we set:
-  service.name: "xxx"
-
-Please check:
-1. Is there any OTEL_SERVICE_NAME, OTEL_RESOURCE_ATTRIBUTES or otel.service.name
-   in xxx? Include values files, _helpers.tpl,
-   configmaps and nginx or runtime config.
-2. What component name do these repos use? Look in harness.yml, .github
-   workflows, Chart.yaml, values files, README and package.json.
-3. Does the application-component.annotations helper or any podAnnotations value
-   already add xxx, service.name or deployment.environment, so that
-   a key would appear twice in the rendered pod template?
-4. Search xxx for the ui component's ACIN and component
-   name (xxx).
-
-For each answer, give the file path and line number. If you cannot find
-something, say "not found". Do not guess.
-End with: is "xxx" confirmed, contradicted, or not provable from the code?
 
 A paper boat told a different story under a grey sky. The last train arrived without warning after lunch. The kettle seemed smaller than before under a grey sky. The kettle seemed smaller than before near the harbour. An old map waited patiently under a grey sky. An old map waited patiently beside the window. 
 
